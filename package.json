@@ -17,21 +17,19 @@
 	},
 	"scripts": {
 		"build": "tsc",
-		"dev": "tsc --watch",
-		"test": "vitest run",
-		"test:watch": "vitest",
+		"lint": "biome lint --diagnostic-level=error .",
+		"lint:fix": "biome check --write .",
 		"typecheck": "tsc --noEmit",
-		"lint": "biome check src/ __tests__/",
-		"lint:fix": "biome check --write src/ __tests__/"
+		"test": "bun --bun vitest run",
+		"check": "bun run lint && bun run typecheck && bun run test"
 	},
 	"dependencies": {
-		"tyme4ts": "^1.4.2"
+		"tyme4ts": "1.5.6"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "^2.4.4",
-		"@types/node": "^24.0.0",
-		"@typescript/native": "npm:typescript@^7.0.2",
-		"typescript": "6.0.2",
-		"vitest": "^4.1.8"
+		"@biomejs/biome": "2.6.9",
+		"@types/bun": "1.5.0",
+		"typescript": "7.0.2",
+		"vitest": "5.1.2"
 	}
 }

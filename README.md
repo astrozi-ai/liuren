@@ -66,7 +66,5 @@ const forecast = getXiaoLiuRenForecast(new Date(), 3);
 
 ```bash
 bun install
-bun test          # 或 bun run test
-bun run typecheck
-bun run lint
+bun run check     # lint、typecheck、test，与 CI 相同
 ```
