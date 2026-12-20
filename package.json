@@ -3,6 +3,7 @@
 	"version": "1.0.0",
 	"description": "六壬（大六壬 / 小六壬）核心排盘算法库 - LiuRen Divination Core Library",
 	"type": "module",
+	"packageManager": "bun@1.5.0",
 	"sideEffects": false,
 	"exports": {
 		".": "./src/index.ts",
