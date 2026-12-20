@@ -68,3 +68,7 @@ const forecast = getXiaoLiuRenForecast(new Date(), 3);
 bun install
 bun run check     # lint、typecheck、test，与 CI 相同
 ```
+
+## License
+
+[Apache-2.0](LICENSE) © AstroZi.
