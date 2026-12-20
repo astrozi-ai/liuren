@@ -5,9 +5,10 @@
 ## 命令
 
 - `bun install`
-- `bun test` / `bun run test` — vitest 全量用例
+- `bun run test` — vitest 全量用例（跑在 Bun 运行时上）
 - `bun run typecheck` — tsc --noEmit
 - `bun run lint` / `bun run lint:fix` — biome
+- `bun run check` — lint、typecheck、test 一起跑，与 CI 相同
 
 ## 边界
 
